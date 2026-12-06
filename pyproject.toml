@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "http-digest-check"
+version = "0.1.0"
+description = "Offline checker for RFC 9530 Content-Digest and Repr-Digest fields in one saved HTTP message."
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+dependencies = []
+keywords = ["http", "content-digest", "repr-digest", "rfc9530", "structured-fields", "webhooks", "integrity", "cli"]
+
+[project.scripts]
+http-digest-check = "http_digest_check.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/bde-labs/http-digest-check"
+Issues = "https://github.com/bde-labs/http-digest-check/issues"
+
+[tool.setuptools]
+packages = ["http_digest_check"]
