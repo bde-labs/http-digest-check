@@ -1,0 +1,7 @@
+HTTP/1.1 200 OK
+Content-Type: application/json
+Content-Length: 19
+Digest: SHA-256=RK/0qy18MlBSVnWgjwz6lZEWjP/lF5HF9bvEF8FabDg=
+Content-Digest: md5=:UFIauregE76D7gDe0/n0JA==:, adler=:P7oGIQ==:
+
+{"hello": "world"}
